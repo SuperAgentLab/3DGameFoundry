@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "name": "template-demo",
+  "bounds": { "width": 80, "depth": 80 },
+  "ground": { "color": "#6a9a5b", "surface": "grass" },
+  "ambient": { "sky": "#87b5e0", "ground": "#4a5a40", "intensity": 1.1 },
+  "sun": { "direction": [-0.45, -0.9, -0.38], "color": "#fff3dc", "intensity": 2.6 },
+  "fog": { "color": "#b9d2ea", "near": 40, "far": 120 },
+  "environment": { "preset": "outdoor" },
+  "objects": [
+    { "id": "plaza", "shape": "plane", "size": [16, 0.05, 16], "position": [0, 0, 0], "color": "#c9c2b2", "collider": "none", "surface": "tiles" },
+    { "id": "tower", "shape": "cylinder", "size": [3, 8, 3], "position": [0, 0, -24], "color": "#b0a090", "collider": "cylinder", "surface": "stone", "label": "瞭望塔" },
+    { "id": "crate-a", "shape": "box", "size": [2, 2, 2], "position": [-13, 0, -12], "rotationY": 20, "color": "#a0703c", "collider": "box", "surface": "planks" },
+    { "id": "crate-b", "shape": "box", "size": [3, 1.5, 2], "position": [15, 0, 11], "rotationY": -15, "color": "#a0703c", "collider": "box", "surface": "planks" },
+    { "id": "rock", "shape": "sphere", "size": [3, 2, 2.5], "position": [-16, 0, 14], "color": "#7d7d85", "collider": "box", "surface": "stone" },
+    { "id": "path-n", "shape": "plane", "size": [3, 0.05, 14], "position": [0, 0, -15], "color": "#8b8579", "collider": "none", "surface": "concrete" },
+    { "id": "wall-n", "shape": "box", "size": [80, 1.5, 1], "position": [0, 0, -39.5], "color": "#8a7d6c", "collider": "box", "tags": ["wall-boundary"], "surface": "brick" },
+    { "id": "wall-s", "shape": "box", "size": [80, 1.5, 1], "position": [0, 0, 39.5], "color": "#8a7d6c", "collider": "box", "tags": ["wall-boundary"], "surface": "brick" },
+    { "id": "wall-e", "shape": "box", "size": [1, 1.5, 78], "position": [39.5, 0, 0], "color": "#8a7d6c", "collider": "box", "tags": ["wall-boundary"], "surface": "brick" },
+    { "id": "wall-w", "shape": "box", "size": [1, 1.5, 78], "position": [-39.5, 0, 0], "color": "#8a7d6c", "collider": "box", "tags": ["wall-boundary"], "surface": "brick" }
+  ],
+  "markers": [
+    { "id": "spawn", "type": "spawn", "position": [0, 0, 0], "rotationY": 0 },
+    { "id": "coin1", "type": "coin", "position": [8, 1, 0] },
+    { "id": "coin2", "type": "coin", "position": [5.66, 1, 5.66] },
+    { "id": "coin3", "type": "coin", "position": [0, 1, 8] },
+    { "id": "coin4", "type": "coin", "position": [-5.66, 1, 5.66] },
+    { "id": "coin5", "type": "coin", "position": [-8, 1, 0] },
+    { "id": "coin6", "type": "coin", "position": [-5.66, 1, -5.66] },
+    { "id": "coin7", "type": "coin", "position": [0, 1, -8] },
+    { "id": "coin8", "type": "coin", "position": [5.66, 1, -5.66] },
+    { "id": "lookout", "type": "poi", "position": [0, 0, -20], "label": "瞭望台入口", "icon": "🔭" }
+  ],
+  "paths": [],
+  "zones": [
+    { "id": "plaza", "name": "中央广场", "rect": [0, 0, 16, 16] },
+    { "id": "north", "name": "北部塔区", "rect": [0, -26, 30, 24] }
+  ],
+  "signs": [
+    { "id": "sign-plaza", "text": "中央广场", "sub": "收集 8 枚金币", "position": [3.5, 0, -8.6], "rotationY": 0, "style": "post" },
+    { "id": "sign-tower", "text": "瞭望塔", "sub": "↑ 北 20 m", "position": [-2.5, 0, -9.5], "rotationY": 0, "style": "post", "color": "#5a3d1f" },
+    { "id": "floor-start", "text": "START", "position": [0, 0, 3], "rotationY": 0, "style": "floor", "width": 3 }
+  ],
+  "routes": [{ "id": "main", "label": "前往瞭望塔", "points": [[0, 0, -1.5], [0, 0, -20]] }],
+  "viewpoints": [
+    { "id": "overview", "position": [30, 26, 30], "lookAt": [0, 0, 0], "purpose": "preview" },
+    { "id": "tower-view", "position": [0, 14, -34], "lookAt": [0, 0, 0], "purpose": "preview" },
+    { "id": "center", "position": [0, 1.6, 4], "lookAt": [0, 1.6, -20], "purpose": "vr" },
+    { "id": "east", "position": [20, 1.6, 0], "lookAt": [0, 1.6, 0], "purpose": "vr" },
+    { "id": "tower-base", "position": [0, 1.6, -18], "lookAt": [0, 1.6, 0], "purpose": "vr" }
+  ]
+}

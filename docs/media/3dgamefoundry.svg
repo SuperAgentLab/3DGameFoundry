@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <title>3DGameFoundry</title>
+  <g stroke="#fffaf0" stroke-width="11" stroke-linejoin="round">
+    <path d="M9 77 44 60V40a35 35 0 0 1 35-35h4a35 35 0 0 1 35 35v21l33 16v34l-71 40-71-40Z"/>
+  </g>
+  <g stroke="#04383b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#14545a" d="m9 77 71-36 71 36v34l-71 40-71-40Z"/>
+    <path fill="#277878" d="M9 77v34l71 40v-37Z"/>
+    <path fill="#0bb39c" d="M9 77v14l21 11v11l14 7v-11l36 19 71-37V77Z"/>
+    <path fill="#7defbb" d="m9 77 71-36 71 36-71 37Z"/>
+    <path d="M80 114v14"/>
+    <path stroke="#fffbe1" d="m27 77 23 12m54 4 21-11"/>
+    <path stroke="#0bb39c" d="m57 79 25 12 24-12" stroke-width="7"/>
+    <rect x="45" y="7" width="71" height="76" rx="34" fill="#ed951e"/>
+    <path d="M103 35h11m-10 15h10M99 65h10"/>
+    <ellipse cx="75" cy="45" rx="31" ry="38" fill="#ffca42"/>
+    <path stroke="#fff4b8" d="M54 44c0-14 8-27 21-27"/>
+    <path fill="#04383b" d="M69 32v26l19-13Z"/>
+  </g>
+</svg>

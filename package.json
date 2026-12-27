@@ -1,0 +1,51 @@
+{
+  "name": "game-agent",
+  "version": "0.1.0",
+  "private": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "description": "通用 3D 游戏制作 harness：创意/策划稿 → 预制作 → 美术与代码并行生产（Seedream、Tripo/混元3D、超分）→ 验证与发布 QA",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "agent": "tsx src/cli.ts",
+    "ui": "tsx src/cli.ts ui",
+    "create": "tsx src/cli.ts create",
+    "resume": "tsx src/cli.ts resume",
+    "improve": "tsx src/cli.ts improve",
+    "verify": "tsx src/cli.ts verify",
+    "play": "tsx src/cli.ts play",
+    "list": "tsx src/cli.ts list",
+    "status": "tsx src/cli.ts status",
+    "assets": "tsx src/cli.ts assets",
+    "doctor": "tsx src/cli.ts doctor",
+    "selftest": "tsx src/cli.ts selftest",
+    "test": "node --import tsx --test test/*.test.ts",
+    "setup": "playwright install chromium",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@types/three": "^0.187.0",
+    "draco3dgltf": "^1.5.9",
+    "meshoptimizer": "^1.3.0",
+    "openai": "^7.65.0",
+    "playwright": "^1.65.1",
+    "sharp": "^0.35.5",
+    "three": "^0.187.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "marked": "^18.3.0"
+  },
+  "optionalDependencies": {
+    "@cursor/sdk": "^1.5.2"
+  }
+}

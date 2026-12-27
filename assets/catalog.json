@@ -1,0 +1,232 @@
+{
+  "_note": "远程免费 glTF 资源目录。许可证仅供参考，商用前请到来源仓库核对。可自行追加条目（id 唯一，url 指向自包含的 .glb）。",
+  "assets": [
+    {
+      "id": "robot-expressive",
+      "name": "表情机器人 RobotExpressive",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/RobotExpressive/RobotExpressive.glb",
+      "license": "CC0（Tomás Laulhé）",
+      "tags": ["robot", "character", "player", "animated", "cartoon", "机器人", "角色", "主角", "卡通"],
+      "description": "卡通机器人，自带丰富动画，非常适合作为主角",
+      "animations": ["Idle", "Walking", "Running", "Jump", "Dance", "Death", "Punch", "Wave", "Yes", "No", "ThumbsUp", "Sitting", "Standing", "WalkJump"]
+    },
+    {
+      "id": "soldier",
+      "name": "士兵 Soldier",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Soldier.glb",
+      "license": "Mixamo 资源（随 three.js 示例分发，商用请自查）",
+      "tags": ["soldier", "human", "character", "player", "animated", "realistic", "士兵", "人物", "角色", "写实"],
+      "description": "写实士兵，带 Idle/Walk/Run 动画",
+      "animations": ["Idle", "Walk", "Run", "TPose"]
+    },
+    {
+      "id": "xbot",
+      "name": "X Bot 人形",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Xbot.glb",
+      "license": "Mixamo 资源（随 three.js 示例分发，商用请自查）",
+      "tags": ["human", "mannequin", "character", "animated", "人形", "假人", "角色"],
+      "description": "Mixamo 人形假人，带 idle/walk/run 等动画"
+    },
+    {
+      "id": "michelle",
+      "name": "舞者 Michelle",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Michelle.glb",
+      "license": "Mixamo 资源（随 three.js 示例分发，商用请自查）",
+      "tags": ["human", "woman", "dancer", "npc", "animated", "女性", "舞者", "NPC"],
+      "description": "跳舞的女性角色，适合作为 NPC"
+    },
+    {
+      "id": "fox",
+      "name": "狐狸 Fox",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Fox/glTF-Binary/Fox.glb",
+      "license": "模型 CC0（PixelMannen），绑定与动画 CC-BY 4.0（tomkranis）",
+      "tags": ["fox", "animal", "creature", "animated", "lowpoly", "狐狸", "动物", "低多边形"],
+      "description": "低多边形狐狸，原始尺寸很大（单位约为厘米），务必用 targetHeight 缩放",
+      "animations": ["Survey", "Walk", "Run"]
+    },
+    {
+      "id": "horse",
+      "name": "马 Horse",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Horse.glb",
+      "license": "随 three.js 示例分发（ro.me 项目），商用请自查",
+      "tags": ["horse", "animal", "animated", "lowpoly", "马", "动物"],
+      "description": "低多边形奔跑的马，带一个奔跑动画"
+    },
+    {
+      "id": "flamingo",
+      "name": "火烈鸟 Flamingo",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Flamingo.glb",
+      "license": "随 three.js 示例分发（ro.me 项目），商用请自查",
+      "tags": ["bird", "flamingo", "animal", "flying", "animated", "鸟", "火烈鸟", "飞行"],
+      "description": "低多边形飞行火烈鸟，带扇翅动画"
+    },
+    {
+      "id": "parrot",
+      "name": "鹦鹉 Parrot",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Parrot.glb",
+      "license": "随 three.js 示例分发（ro.me 项目），商用请自查",
+      "tags": ["bird", "parrot", "animal", "flying", "animated", "鸟", "鹦鹉", "飞行"],
+      "description": "低多边形飞行鹦鹉，带扇翅动画"
+    },
+    {
+      "id": "stork",
+      "name": "鹳 Stork",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Stork.glb",
+      "license": "随 three.js 示例分发（ro.me 项目），商用请自查",
+      "tags": ["bird", "stork", "animal", "flying", "animated", "鸟", "飞行"],
+      "description": "低多边形飞行的鹳，带扇翅动画"
+    },
+    {
+      "id": "barramundi-fish",
+      "name": "尖吻鲈鱼",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BarramundiFish/glTF-Binary/BarramundiFish.glb",
+      "license": "CC0",
+      "tags": ["fish", "animal", "underwater", "鱼", "水下"],
+      "description": "写实的鱼（静态）"
+    },
+    {
+      "id": "cesium-man",
+      "name": "行走小人 CesiumMan",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMan/glTF-Binary/CesiumMan.glb",
+      "license": "CC-BY 4.0（Cesium）",
+      "tags": ["human", "character", "walking", "animated", "npc", "人物", "行走", "NPC"],
+      "description": "带行走循环动画的简单人物"
+    },
+    {
+      "id": "brainstem",
+      "name": "机械人 BrainStem",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BrainStem/glTF-Binary/BrainStem.glb",
+      "license": "CC-BY 4.0（Keith Hunter / Smith Micro）",
+      "tags": ["robot", "mech", "character", "animated", "enemy", "机器人", "机甲", "敌人"],
+      "description": "带动画的机械人，可作为敌人"
+    },
+    {
+      "id": "ferrari",
+      "name": "法拉利跑车",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/ferrari.glb",
+      "license": "随 three.js 示例分发，商用请自查",
+      "tags": ["car", "vehicle", "racing", "sports car", "汽车", "赛车", "跑车", "载具"],
+      "description": "精细跑车模型，适合赛车游戏（车轮是独立节点，可单独旋转）"
+    },
+    {
+      "id": "milk-truck",
+      "name": "牛奶卡车",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMilkTruck/glTF-Binary/CesiumMilkTruck.glb",
+      "license": "CC-BY 4.0（Cesium）",
+      "tags": ["truck", "vehicle", "car", "cartoon", "卡车", "汽车", "载具"],
+      "description": "卡通卡车，车轮带转动动画"
+    },
+    {
+      "id": "toy-car",
+      "name": "玩具车",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb",
+      "license": "CC-BY 4.0（Guido Odendahl）",
+      "tags": ["car", "toy", "vehicle", "玩具", "汽车"],
+      "description": "精致玩具车（静态）"
+    },
+    {
+      "id": "collision-world",
+      "name": "第一人称关卡 collision-world",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/collision-world.glb",
+      "license": "随 three.js 示例分发，商用请自查",
+      "tags": ["level", "map", "environment", "fps", "platform", "关卡", "地图", "场景", "第一人称", "平台"],
+      "description": "three.js FPS 示例用的关卡几何体，配合 Octree 碰撞使用"
+    },
+    {
+      "id": "littlest-tokyo",
+      "name": "迷你东京街景",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/LittlestTokyo.glb",
+      "license": "CC-BY 4.0（Glen Fox）",
+      "tags": ["city", "building", "environment", "diorama", "animated", "城市", "建筑", "场景", "街景"],
+      "description": "带动画的微缩街景（约 4MB，偏重，适合作为展示场景）"
+    },
+    {
+      "id": "chess-set",
+      "name": "国际象棋套装",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ABeautifulGame/glTF-Binary/ABeautifulGame.glb",
+      "license": "CC-BY 4.0（ASWF）",
+      "tags": ["chess", "board game", "props", "国际象棋", "棋盘", "道具"],
+      "description": "完整国际象棋棋盘与棋子（体积较大）"
+    },
+    {
+      "id": "lantern",
+      "name": "路灯 Lantern",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Lantern/glTF-Binary/Lantern.glb",
+      "license": "CC0",
+      "tags": ["lantern", "lamp", "street", "props", "decoration", "路灯", "灯笼", "道具", "装饰"],
+      "description": "写实路灯道具"
+    },
+    {
+      "id": "flower",
+      "name": "花 Flower",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/Flower/Flower.glb",
+      "license": "随 three.js 示例分发，商用请自查",
+      "tags": ["flower", "plant", "nature", "decoration", "花", "植物", "装饰"],
+      "description": "花朵模型，可用于装饰或撒点"
+    },
+    {
+      "id": "avocado",
+      "name": "牛油果",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Avocado/glTF-Binary/Avocado.glb",
+      "license": "CC0",
+      "tags": ["food", "fruit", "collectible", "pickup", "食物", "水果", "收集品", "道具"],
+      "description": "写实牛油果，原始尺寸极小（约 6cm），需要放大；适合作为收集品"
+    },
+    {
+      "id": "water-bottle",
+      "name": "水瓶",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/WaterBottle/glTF-Binary/WaterBottle.glb",
+      "license": "CC0",
+      "tags": ["bottle", "pickup", "props", "potion", "水瓶", "道具", "补给"],
+      "description": "写实水瓶，可作为补给道具"
+    },
+    {
+      "id": "boombox",
+      "name": "收音机",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BoomBox/glTF-Binary/BoomBox.glb",
+      "license": "CC0",
+      "tags": ["radio", "props", "retro", "收音机", "道具", "复古"],
+      "description": "复古收音机道具，原始尺寸很小"
+    },
+    {
+      "id": "antique-camera",
+      "name": "古董相机",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/AntiqueCamera/glTF-Binary/AntiqueCamera.glb",
+      "license": "CC0",
+      "tags": ["camera", "props", "antique", "相机", "道具", "古董"],
+      "description": "带三脚架的古董相机道具"
+    },
+    {
+      "id": "sheen-chair",
+      "name": "绒面椅子",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SheenChair/glTF-Binary/SheenChair.glb",
+      "license": "CC-BY 4.0（Wayfair）",
+      "tags": ["chair", "furniture", "interior", "椅子", "家具", "室内"],
+      "description": "室内家具"
+    },
+    {
+      "id": "duck",
+      "name": "橡皮鸭",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Duck/glTF-Binary/Duck.glb",
+      "license": "SCEA Shared Source License 1.0",
+      "tags": ["duck", "toy", "collectible", "cute", "鸭子", "玩具", "收集品", "可爱"],
+      "description": "经典黄色橡皮鸭"
+    },
+    {
+      "id": "primary-ion-drive",
+      "name": "离子推进器",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/master/examples/models/gltf/PrimaryIonDrive.glb",
+      "license": "随 three.js 示例分发，商用请自查",
+      "tags": ["scifi", "spaceship", "engine", "space", "科幻", "飞船", "太空"],
+      "description": "科幻推进器部件，自带发光与动画"
+    },
+    {
+      "id": "dragon-glass",
+      "name": "玻璃龙",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/DragonAttenuation/glTF-Binary/DragonAttenuation.glb",
+      "license": "CC-BY 4.0",
+      "tags": ["dragon", "statue", "glass", "boss", "龙", "雕像", "玻璃"],
+      "description": "半透明玻璃材质的龙雕像（材质偏重）"
+    }
+  ]
+}

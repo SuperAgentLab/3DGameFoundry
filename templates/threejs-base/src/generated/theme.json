@@ -1,0 +1,12 @@
+{
+  "primary": "#ffc83d",
+  "accent": "#4fc3f7",
+  "danger": "#ff5a5f",
+  "success": "#5bd67a",
+  "text": "#f4f6fa",
+  "panel": "rgba(16, 22, 32, 0.72)",
+  "panelBorder": "rgba(255, 255, 255, 0.14)",
+  "font": "'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif",
+  "radius": 10,
+  "style": "clean"
+}

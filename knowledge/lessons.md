@@ -1,0 +1,4 @@
+- three r187 中 `THREE.PCFSoftShadowMap` 已被移除，会打印警告并回退到 PCFShadowMap，直接使用 `PCFShadowMap`。
+- 竖直旋转的硬币：先 `geometry.rotateX(Math.PI / 2)` 让圆面朝前，再每帧改 `rotation.y`；直接改 rotation.x 后再转 z 会一直侧面朝向镜头。
+- 计算模型包围盒前要 `updateMatrixWorld(true)`；骨骼模型要用 `Box3.setFromObject(obj, true)`，否则按 targetHeight 缩放后可能小到看不见（模板的 loadModel 已处理）。
+- Fox、Avocado 等 Khronos 示例模型原始单位差异很大，必须用 `loadModel(url, { targetHeight })` 统一尺寸。
